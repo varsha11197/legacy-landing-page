@@ -109,10 +109,13 @@ export function Footer() {
                   </svg>
                 </a>
                 <a href="https://www.threads.com/@legacymag.me?igshid=NTc4MTIwNjQ2YQ==" target="_blank" rel="noopener noreferrer" className="text-muted-foreground transition-all duration-300 hover:text-primary hover:scale-110">
-                  {/* Official Threads Logo */}
-                  <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
-                    <path d="M16 12a4 4 0 1 1-8 0 4 4 0 0 1 8 0Zm4.5-4h-1.55c-.53-2.12-2.3-3.7-4.45-3.95V2.5A2.5 2.5 0 0 0 12 0a2.5 2.5 0 0 0-2.5 2.5v1.55C7.35 4.3 5.58 5.88 5.05 8H3.5a2.5 2.5 0 0 0 0 5h1.55c.53 2.12 2.3 3.7 4.45 3.95v1.55A2.5 2.5 0 0 0 12 21a2.5 2.5 0 0 0 2.5-2.5v-1.55c2.15-.25 3.92-1.83 4.45-3.95H20.5a2.5 2.5 0 0 0 0-5Z" />
-                  </svg>
+                  <Image
+                    src="/images/Threads-Logo.png"
+                    alt="Threads"
+                    width={20}
+                    height={20}
+                    className="h-5 w-5 brightness-0 invert"
+                  />
                 </a>
               </div>
             </div>
